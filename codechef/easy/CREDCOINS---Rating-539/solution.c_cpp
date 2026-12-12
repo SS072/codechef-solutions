@@ -1,0 +1,14 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int a, receive, bill;
+    cin >> a;
+    for (int i = 0;i < a;i++){
+        cin >> receive >> bill;
+        int total = receive*bill;
+        int bag = total/100;
+        cout << bag <<endl;
+    }
+}
