@@ -65,7 +65,7 @@ Not now
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T14:20:53.695Z  
+**Submitted:** 2026-12-12T14:25:02.884Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -77,13 +77,18 @@ int main() {
     cin >> a;
     for (int i = 0;i < a;i++){
         cin >> b >> c >> d;
+        if (b + c + d >= 2)
+            cout << "Not now\n";
+        else
+            cout << "Water filling time\n";
+
+        /* Can be solved in this way also
         if(b && c || b && d || c && d == 1)
             cout << "Not now" <<endl;
         else
-            cout << "Water filling time" <<endl;
+            cout << "Water filling time" <<endl;*/
     }
 }
-
 ```
 
 ---
