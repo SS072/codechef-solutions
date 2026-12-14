@@ -1,0 +1,24 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int a, b, c, min_year;
+    cin >> a;
+    for (int i = 0;i < a;i++){
+        cin >> b >> min_year;
+        int d = 0;
+        int f = 0;
+        for (int j = 0;j < b;j++){
+            cin >> c;
+            if (c >= min_year)
+                d++;
+            else
+                f++;
+        }
+        if (d != 0)
+            cout << d <<endl;
+        else
+            cout << "0" <<endl;
+    }
+}
