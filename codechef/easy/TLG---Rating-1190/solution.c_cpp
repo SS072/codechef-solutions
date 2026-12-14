@@ -1,0 +1,33 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int test_case, p1, p2, leader, highest = 0, player, lead, temp = 0, sum1 = 0, sum2 = 0;
+    cin >> test_case;
+    
+    for (int i = 0;i < test_case;i++){
+        cin >> p1 >> p2;
+        sum1 += p1;
+        sum2 += p2;
+        
+        if (sum1 > sum2){
+            lead = sum1 - sum2;
+            
+            if (lead > highest){
+                highest = lead;
+                player = 1;
+            }
+        }
+        
+        else{
+            lead = sum2 - sum1;
+            
+            if(lead > highest){
+                highest = lead;
+                player = 2;
+            }
+        }
+    }
+    cout << player << " " << highest <<endl;
+}
