@@ -59,7 +59,7 @@ YES
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T13:44:46.571Z  
+**Submitted:** 2026-12-21T13:56:58.867Z  
 
 ```cpp
 #include <bits/stdc++.h>
