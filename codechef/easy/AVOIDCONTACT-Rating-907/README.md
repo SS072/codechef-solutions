@@ -62,7 +62,7 @@ $C$ $\_$ $C$ $\_$ $C$
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-22T14:23:33.148Z  
+**Submitted:** 2026-12-22T14:41:19.370Z  
 
 ```cpp
 #include <bits/stdc++.h>
